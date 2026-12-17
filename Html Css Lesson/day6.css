@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Playwrite+AU+SA+Guides&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Isometra&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Isometra&family=Space+Grotesk:wght@300..700&display=swap');
+
+.nav{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+    font-family: "BBH Bogle", sans-serif;
+}
+.logo h1,.links a{
+    color: white;
+}
+
+*{
+ padding: 0px;
+ margin: 0px;
+}
+
+.links a{
+ padding: 20px;
+ text-decoration: none;
+}
+.signin button{
+    background-color: yellowgreen;
+    padding: 20px;
+    border-radius: 30px;
+    border-style: none;
+  font-family: "Bitcount Single", system-ui;
+}
+.logo h1{
+    font-family: "Playwrite AU SA Guides", cursive;
+}
+.home{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    background-color: black;
+}
+.left{
+    width: 50%;
+    margin: 0px 120px;
+    color: white;
+}
+.right{
+    width: 50%;
+}
+.right img{
+    width: 400px;
+    margin: 0px 120px;
+}
+.left h3, .h1, .btn{
+    margin: 15px 0px;
+      font-family: "Bitcount Single", system-ui;
+
+}
+.left h1{
+      font-family: "Bitcount Single", system-ui;
+
+}
+.left p{
+      font-family: "Bitcount Single", system-ui;
+
+}
+.btn{margin-top: 50px;}
+.btn1{
+    border-radius: 20px;
+    padding: 10px;
+}
+.btn2{
+    border-color: white;
+    color: white;
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    margin-left: 20px;
+}
+.nav2{
+    background-color: greenyellow;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    padding: 20px 120px;
+}
+.nav2 h4{
+    text-align: center;
+}
+.service{
+    background-color: black;
+    
+}
+.top {
+    margin-left: 120px;
+    padding: 20px;
+}
+.h1a{ display: flex;
+align-items: center;
+color: white;
+}
+.h1a a{
+    color: white;
+    margin-left: 700px;
+}

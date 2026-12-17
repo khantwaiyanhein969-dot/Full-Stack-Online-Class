@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3</title>
+</head>
+<style>
+    body {
+        background-image: linear-gradient(to bottom, #2b1e38, #4b2c4e, #7b88b8);
+        height: 800px;
+        margin: 0px;
+    }
+
+.card {
+        width: 340px;
+        background-image: linear-gradient(to bottom, #3b2645, #5e3857, #8e9cd1);
+        margin: auto;
+        margin-top: 70px;
+        padding: 40px;
+        border-radius: 45px;
+        text-align: center;
+        color: white;
+}
+.profile {
+        width: 110px;
+        height: 110px;
+        background-color: white;
+        border-radius: 55px;
+        margin-bottom: 25px;
+        opacity: 0.8;
+    }
+    .text-input {
+        width: 250px;
+        padding: 8px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        border: none;
+}
+
+    .row {
+        width: 265px;
+        margin: auto;
+        margin-top: 10px;
+        margin-bottom: 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+.forgot-text {
+        color: #e0e7ff;
+        margin: 0px;
+    }
+.login-btn {
+        width: 200px;
+        padding: 10px;
+        border-radius: 20px;
+        border: none;
+        background-image: linear-gradient(to right, #4a1536, #4b56a6);
+        color: white;
+    }
+</style>
+<body>
+
+<div class="card">
+        <img src="./user.jpg" class="profile">
+
+        <form>
+            <input type="text" placeholder="Email ID" class="text-input"><br>
+            <input type="password" placeholder="Password" class="text-input"><br>
+            <div class="row">
+                <div>
+                    <input type="checkbox"> Remember me
+                </div>
+                <p class="forgot-text">Forgot Password?</p>
+            </div>
+        <input type="button" value="LOGIN" class="login-btn">
+        </form>
+    </div>
+</body>
+</html>
